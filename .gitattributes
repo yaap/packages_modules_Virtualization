@@ -1,0 +1,7 @@
+guest/kernel/android15-6.6/arm64/vmlinux filter=lfs diff=lfs merge=lfs -text
+guest/kernel/android15-6.6/arm64/16k/vmlinux filter=lfs diff=lfs merge=lfs -text
+guest/kernel/android15-6.6/x86_64/vmlinux filter=lfs diff=lfs merge=lfs -text
+guest/kernel/android16-6.12/arm64/16k/vmlinux filter=lfs diff=lfs merge=lfs -text
+guest/kernel/android16-6.12/arm64/vmlinux filter=lfs diff=lfs merge=lfs -text
+guest/kernel/android16-6.12/x86_64/vmlinux filter=lfs diff=lfs merge=lfs -text
+libs/apkverify/tests/data/input.272629760 filter=lfs diff=lfs merge=lfs -text
